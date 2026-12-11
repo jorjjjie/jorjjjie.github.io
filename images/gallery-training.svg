@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Basketball training illustration">
+  <rect width="1200" height="900" fill="#eef7f1"/>
+  <rect x="0" y="560" width="1200" height="340" fill="#cfe4d6"/>
+  <rect x="120" y="170" width="960" height="430" rx="24" fill="#ffffff" stroke="#b9d6c5" stroke-width="6"/>
+  <circle cx="350" cy="430" r="120" fill="#f39a4a" stroke="#d9772a" stroke-width="10"/>
+  <path d="M230 430h240M350 310v240M266 346c70 40 70 128 0 168M434 346c-70 40-70 128 0 168" stroke="#d9772a" stroke-width="10" fill="none"/>
+  <path d="M760 620l70-170 90 40-40 130 110 20-20 70-150-30-60-60z" fill="#1f7a43"/>
+  <circle cx="845" cy="360" r="45" fill="#7aa98d"/>
+  <path d="M690 290h160v18H690z" fill="#14532d"/>
+  <text x="600" y="120" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" text-anchor="middle" fill="#14532d">Training Day</text>
+</svg>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Basketball gallery and highlights for Ken Alterado's portfolio.">
+  <title>Gallery | Ken Alterado</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Ken <span>Alterado</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">Menu</button>
+      <nav aria-label="Main navigation">
+        <ul id="main-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Gallery & Highlights</p>
+          <h1>Moments that define the grind</h1>
+          <p>A collection of basketball moments that represent training, teamwork, and game-day focus. Use the filter to view highlights.</p>
+        </div>
+
+        <div class="filter-row" aria-label="Gallery filters">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="training" type="button">Training</button>
+          <button class="filter-btn" data-filter="team" type="button">Team</button>
+          <button class="filter-btn" data-filter="gameday" type="button">Game Day</button>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-item" data-category="training">
+            <img src="images/gallery-training.svg" alt="Illustration of basketball training with a ball and practice movement" loading="lazy" width="1200" height="900">
+            <div class="gallery-caption">
+              <h2>Training Day</h2>
+              <p>Building skills through consistent drills and focused practice.</p>
+            </div>
+          </article>
+
+          <article class="gallery-item" data-category="team">
+            <img src="images/gallery-team.svg" alt="Illustration of a basketball team huddle showing unity" loading="lazy" width="1200" height="900">
+            <div class="gallery-caption">
+              <h2>Team Huddle</h2>
+              <p>Trust and communication are the foundation of every strong team.</p>
+            </div>
+          </article>
+
+          <article class="gallery-item" data-category="gameday">
+            <img src="images/gallery-gameday.svg" alt="Illustration of a basketball court on game day with a ball" loading="lazy" width="1200" height="900">
+            <div class="gallery-caption">
+              <h2>Game Day</h2>
+              <p>Bringing energy, focus, and heart when it matters most.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Want to connect?</h2>
+            <p>Send a message for collaborations, team opportunities, or just to talk basketball.</p>
+          </div>
+          <a class="btn btn-primary" href="contact.html">Contact Ken</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ken Alterado</h3>
+        <p>Personal basketball portfolio built with passion, discipline, and teamwork.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+      <div>
+        <h3>Motto</h3>
+        <p>"Work hard. Play smart. Stay humble."</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Ken Alterado. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

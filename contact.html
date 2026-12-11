@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Ken Alterado through this portfolio website.">
+  <title>Contact | Ken Alterado</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Ken <span>Alterado</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">Menu</button>
+      <nav aria-label="Main navigation">
+        <ul id="main-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h1>Let's connect</h1>
+          <p>Have a question, an opportunity, or a message for Ken? Fill out the form below.</p>
+        </div>
+
+        <div class="contact-layout">
+          <aside class="contact-card" aria-label="Contact information">
+            <h2>Contact Details</h2>
+            <p>I'm always open to connecting with fellow athletes, coaches, and people who love basketball.</p>
+            <ul class="info-list">
+              <li><strong>Name:</strong> Ken Alterado</li>
+              <li><strong>Sport:</strong> Basketball</li>
+              <li><strong>Location:</strong> Philippines</li>
+              <li><strong>Availability:</strong> Open for team and community opportunities</li>
+            </ul>
+          </aside>
+
+          <section class="form-card" aria-label="Contact form">
+            <h2>Send a Message</h2>
+            <form id="contactForm" novalidate>
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+              <p class="error" id="nameError" aria-live="polite"></p>
+
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              <p class="error" id="emailError" aria-live="polite"></p>
+
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="General Message">General Message</option>
+                <option value="Team Opportunity">Team Opportunity</option>
+                <option value="Training">Training</option>
+                <option value="Other">Other</option>
+              </select>
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+              <p class="form-note">This is a demo portfolio form. Validation is handled with JavaScript.</p>
+              <p class="error" id="messageError" aria-live="polite"></p>
+
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <div id="formStatus" class="form-status" aria-live="polite"></div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ken Alterado</h3>
+        <p>Personal basketball portfolio built with passion, discipline, and teamwork.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="gallery.html">Gallery</a></p>
+      </div>
+      <div>
+        <h3>Motto</h3>
+        <p>"Work hard. Play smart. Stay humble."</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Ken Alterado. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

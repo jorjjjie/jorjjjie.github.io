@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900" role="img" aria-label="Portrait placeholder for Ken Alterado">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dff0e6"/>
+      <stop offset="100%" stop-color="#8fc3a3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <circle cx="400" cy="320" r="150" fill="#f6fbf8" opacity="0.95"/>
+  <circle cx="400" cy="300" r="70" fill="#7aa98d"/>
+  <ellipse cx="400" cy="430" rx="120" ry="90" fill="#7aa98d"/>
+  <rect x="0" y="560" width="800" height="340" fill="#1f7a43" opacity="0.12"/>
+  <text x="400" y="690" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" text-anchor="middle" fill="#14532d">Ken Alterado</text>
+  <text x="400" y="740" font-family="Arial, Helvetica, sans-serif" font-size="30" text-anchor="middle" fill="#2f5a45">Student Athlete | Basketball</text>
+  <circle cx="640" cy="170" r="90" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.7"/>
+  <path d="M550 170h180M640 80v180" stroke="#ffffff" stroke-width="10" opacity="0.7"/>
+</svg>

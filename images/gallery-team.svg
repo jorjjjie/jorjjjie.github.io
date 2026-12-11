@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Basketball team huddle illustration">
+  <rect width="1200" height="900" fill="#f3faf6"/>
+  <circle cx="600" cy="470" r="260" fill="#dceee3"/>
+  <circle cx="600" cy="300" r="55" fill="#7aa98d"/>
+  <circle cx="430" cy="360" r="50" fill="#8ab89a"/>
+  <circle cx="770" cy="360" r="50" fill="#8ab89a"/>
+  <circle cx="360" cy="520" r="50" fill="#96c2a7"/>
+  <circle cx="840" cy="520" r="50" fill="#96c2a7"/>
+  <path d="M520 640l80-220 80 220-80 40z" fill="#1f7a43"/>
+  <path d="M350 640l80-170 70 60-40 150z" fill="#2f8a56"/>
+  <path d="M850 640l-80-170-70 60 40 150z" fill="#2f8a56"/>
+  <path d="M280 700l80-130 70 60-30 120z" fill="#4aa16c"/>
+  <path d="M920 700l-80-130-70 60 30 120z" fill="#4aa16c"/>
+  <text x="600" y="130" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" text-anchor="middle" fill="#14532d">Team Huddle</text>
+  <text x="600" y="820" font-family="Arial, Helvetica, sans-serif" font-size="30" text-anchor="middle" fill="#3f6652">Trust. Discipline. Unity.</text>
+</svg>

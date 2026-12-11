@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Basketball game day court illustration">
+  <rect width="1200" height="900" fill="#eef8f2"/>
+  <rect x="80" y="160" width="1040" height="580" rx="26" fill="#f8fcfa" stroke="#b8d6c5" stroke-width="8"/>
+  <rect x="80" y="160" width="220" height="580" fill="none" stroke="#b8d6c5" stroke-width="8"/>
+  <rect x="900" y="160" width="220" height="580" fill="none" stroke="#b8d6c5" stroke-width="8"/>
+  <line x1="600" y1="160" x2="600" y2="740" stroke="#b8d6c5" stroke-width="8"/>
+  <circle cx="600" cy="450" r="110" fill="none" stroke="#b8d6c5" stroke-width="8"/>
+  <path d="M300 160v580M900 160v580" stroke="#b8d6c5" stroke-width="0"/>
+  <rect x="110" y="390" width="60" height="120" fill="none" stroke="#1f7a43" stroke-width="8"/>
+  <rect x="1030" y="390" width="60" height="120" fill="none" stroke="#1f7a43" stroke-width="8"/>
+  <circle cx="760" cy="360" r="70" fill="#f39a4a" stroke="#d9772a" stroke-width="8"/>
+  <path d="M690 360h140M760 290v140M718 318c40 22 40 62 0 84M802 318c-40 22-40 62 0 84" stroke="#d9772a" stroke-width="8" fill="none"/>
+  <text x="600" y="115" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" text-anchor="middle" fill="#14532d">Game Day</text>
+  <text x="600" y="825" font-family="Arial, Helvetica, sans-serif" font-size="30" text-anchor="middle" fill="#3f6652">Focus. Effort. Heart.</text>
+</svg>
